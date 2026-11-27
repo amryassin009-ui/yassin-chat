@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>YassinChat</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Login -->
+
+        <div class="login-screen" id="loginScreen">
+
+            <div class="login-box">
+
+                <h1>YassinChat</h1>
+
+                <p>تواصل مع أصحابك في أي وقت</p>
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="اسمك"
+                >
+
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="اسم المستخدم"
+                >
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="كلمة المرور"
+                >
+
+                <button id="loginButton">
+                    تسجيل الدخول
+                </button>
+
+                <button id="registerButton">
+                    إنشاء حساب جديد
+                </button>
+
+                <p id="loginMessage"></p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Main Application -->
+
+        <div class="main-screen" id="mainScreen">
+
+            <!-- Sidebar -->
+
+            <aside class="sidebar">
+
+                <div class="sidebar-header">
+
+                    <h2>YassinChat</h2>
+
+                    <button id="addFriendButton">
+                        +
+                    </button>
+
+                </div>
+
+                <input
+                    type="text"
+                    id="searchFriends"
+                    placeholder="ابحث عن محادثة..."
+                >
+
+                <div class="friends-list" id="friendsList">
+
+                    <p>لا توجد محادثات حتى الآن</p>
+
+                </div>
+
+            </aside>
+
+
+            <!-- Chat -->
+
+            <main class="chat">
+
+                <div class="chat-header">
+
+                    <div>
+                        <h3 id="friendName">
+                            اختر محادثة
+                        </h3>
+
+                        <p id="friendStatus">
+                            -
+                        </p>
+                    </div>
+
+                    <div class="call-buttons">
+
+                        <button id="audioCallButton">
+                            📞
+                        </button>
+
+                        <button id="videoCallButton">
+                            🎥
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="messages" id="messages">
+
+                    <p class="welcome-message">
+                        أهلاً بك في YassinChat
+                    </p>
+
+                </div>
+
+
+                <div class="message-tools">
+
+                    <input
+                        type="text"
+                        id="messageInput"
+                        placeholder="اكتب رسالتك..."
+                    >
+
+                    <button id="sendButton">
+                        إرسال
+                    </button>
+
+                    <button id="voiceButton">
+                        🎤
+                    </button>
+
+                    <input
+                        type="file"
+                        id="imageInput"
+                        accept="image/*"
+                        hidden
+                    >
+
+                    <button id="imageButton">
+                        🖼️
+                    </button>
+
+                </div>
+
+            </main>
+
+        </div>
+
+    </div>
+
+
+    <!-- Call Window -->
+
+    <div class="call-window" id="callWindow">
+
+        <h2 id="callTitle">مكالمة</h2>
+
+        <video id="remoteVideo" autoplay playsinline></video>
+
+        <video id="localVideo" autoplay muted playsinline></video>
+
+        <audio id="remoteAudio" autoplay></audio>
+
+        <p id="callStatus">في انتظار الاتصال...</p>
+
+        <button id="answerCallButton">
+            قبول
+        </button>
+
+        <button id="endCallButton">
+            إنهاء المكالمة
+        </button>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

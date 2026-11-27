@@ -1,0 +1,259 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #e9edef;
+    height: 100vh;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    background: #00a884;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+input {
+    border: 1px solid #ddd;
+    padding: 13px;
+    border-radius: 8px;
+    outline: none;
+}
+
+.app {
+    width: 100%;
+    height: 100vh;
+}
+
+/* Login */
+
+.login-screen {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #075e54;
+}
+
+.login-box {
+    background: white;
+    width: 350px;
+    padding: 30px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+}
+
+.login-box h1 {
+    color: #075e54;
+}
+
+.login-box p {
+    color: #777;
+}
+
+/* Main Screen */
+
+.main-screen {
+    display: none;
+    width: 100%;
+    height: 100vh;
+    background: white;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 330px;
+    background: white;
+    border-left: 1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-header {
+    background: #075e54;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#searchFriends {
+    margin: 12px;
+    background: #f0f2f5;
+}
+
+.friends-list {
+    overflow-y: auto;
+}
+
+.friends-list p {
+    padding: 20px;
+    color: #777;
+}
+
+.friend {
+    padding: 18px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+}
+
+.friend:hover {
+    background: #f0f2f5;
+}
+
+/* Chat */
+
+.chat {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background: #efeae2;
+}
+
+.chat-header {
+    height: 75px;
+    background: #f0f2f5;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chat-header p {
+    color: #777;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.call-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.messages {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.welcome-message {
+    text-align: center;
+    color: #777;
+    margin: auto;
+}
+
+.message {
+    background: white;
+    padding: 12px;
+    border-radius: 10px;
+    max-width: 75%;
+    align-self: flex-start;
+    overflow-wrap: anywhere;
+}
+
+.my-message {
+    background: #d9fdd3;
+    align-self: flex-end;
+}
+
+/* Message Tools */
+
+.message-tools {
+    background: #f0f2f5;
+    padding: 12px;
+    display: flex;
+    gap: 8px;
+}
+
+.message-tools input[type="text"] {
+    flex: 1;
+}
+
+/* Call Window */
+
+.call-window {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: #202c33;
+    color: white;
+    z-index: 10;
+    padding: 25px;
+    text-align: center;
+}
+
+.call-window video {
+    width: 45%;
+    max-height: 55vh;
+    background: black;
+    border-radius: 12px;
+    margin: 15px 5px;
+    object-fit: cover;
+}
+
+.call-window button {
+    margin: 10px;
+}
+
+#endCallButton {
+    background: #e53935;
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+
+    .main-screen {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        height: 35%;
+    }
+
+    .chat {
+        height: 65%;
+    }
+
+    .sidebar-header {
+        padding: 12px;
+    }
+
+    .friends-list {
+        display: flex;
+        overflow-x: auto;
+    }
+
+    .friend {
+        min-width: 130px;
+    }
+
+    .message-tools {
+        gap: 5px;
+        padding: 7px;
+    }
+
+    .message-tools button {
+        padding: 10px;
+    }
+
+    .call-window video {
+        width: 95%;
+    }
+}
